@@ -1,0 +1,33 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6fa;
+}
+
+.container { margin-top: 30px; margin-bottom: 30px; }
+
+.card { border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+
+h2 { color: #2c3e50; }
+
+.btn-success { background-color: #28a745; border-color: #28a745; }
+.btn-success:hover { background-color: #218838; border-color: #1e7e34; }
+
+.btn-danger { background-color: #dc3545; border-color: #dc3545; }
+.btn-danger:hover { background-color: #c82333; border-color: #bd2130; }
+
+.btn-warning { background-color: #ffc107; border-color: #ffc107; }
+.btn-warning:hover { background-color: #e0a800; border-color: #d39e00; }
+
+.btn-secondary { background-color: #6c757d; border-color: #6c757d; }
+.btn-secondary:hover { background-color: #5a6268; border-color: #545b62; }
+
+.btn-info { background-color: #17a2b8; border-color: #17a2b8; }
+.btn-info:hover { background-color: #138496; border-color: #117a8b; }
+
+.table-striped tbody tr:nth-of-type(odd) { background-color: #f9f9f9; }
+.table-hover tbody tr:hover { background-color: #f1f1f1; }
+
+.navbar { border-radius: 0; }
+input.form-control { border-radius: 5px; }
+.input-group input { border-radius: 5px 0 0 5px; }
+.input-group button { border-radius: 0 5px 5px 0; }
